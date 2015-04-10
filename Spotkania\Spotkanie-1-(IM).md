@@ -20,6 +20,7 @@ Plan spotkania:
 12.	Podsumowanie poprzedniego spotkania
 
 Notatki
+
 1.	Przemysław M. został przewodniczącym spotkania, Łukasz P. został notariuszem
 
 2.	Pomysły zostały zebrane, każdy z obecnych członków zespołu zanotował owe pomysły. Ustalony czas na przemyślenie tematów został wyznaczony do następnego spotkania (2.04.2015), kiedy to wszystkie wątpliwości zostaną poddane dyskusji i skonfrontowane z materiałami, które przygotują Przemysław oraz Piotr.

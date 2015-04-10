@@ -1,6 +1,6 @@
 Data spotkania: 29.03.2015r
 
-Plan spotkania:
+# Plan spotkania:
 
 1.	Podział ról
 
@@ -19,7 +19,7 @@ Plan spotkania:
 11.	Ustalenie terminu następnego spotkania (wybór kierownika zebrania oraz notariusza)
 12.	Podsumowanie poprzedniego spotkania
 
-Notatki
+# Notatki
 
 1.	Przemysław M. został przewodniczącym spotkania, Łukasz P. został notariuszem
 
@@ -32,17 +32,17 @@ Notatki
 5.	Określenie umiejętności każdego z członków zespołu, podział organizacji pracy nad projektem na poszczególnych członków
 
 
-P. Michalik - leader zespołu, programowanie, algorytmika, testy automatyczne aplikacji, kontrola wersji
+* P. Michalik - leader zespołu, programowanie, algorytmika, testy automatyczne aplikacji, kontrola wersji
 
-P. Marchlewicz - projekt systemu, grafika, web master, structure of writing process
+* P. Marchlewicz - projekt systemu, grafika, web master, structure of writing process
 
-P. Kuźma - koncepcje metodyki, programowanie, testy automatyczne aplikacji, technical leader
+* P. Kuźma - koncepcje metodyki, programowanie, testy automatyczne aplikacji, technical leader
 
-Ł. Kracoń- programowanie, algorytmika, kontrola wersji, progaming leader
+* Ł. Kracoń- programowanie, algorytmika, kontrola wersji, progaming leader
 
-Ł. Paczkowski - grafika, web master, dokumentacja projektu, presentation producer, testy aplikacji 
+* Ł. Paczkowski - grafika, web master, dokumentacja projektu, presentation producer, testy aplikacji 
 
-H. Żarna - nieobecny na spotkaniu, brak możliwości sprawdzenia umiejętności
+* H. Żarna - nieobecny na spotkaniu, brak możliwości sprawdzenia umiejętności
 
 6.	System pracy grupowej Asana
 

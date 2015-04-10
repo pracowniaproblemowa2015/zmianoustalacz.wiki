@@ -31,12 +31,19 @@ Notatki
 
 5.	Określenie umiejętności każdego z członków zespołu, podział organizacji pracy nad projektem na poszczególnych członków
 
+
 P. Michalik - leader zespołu, programowanie, algorytmika, testy automatyczne aplikacji, kontrola wersji
+
 P. Marchlewicz - projekt systemu, grafika, web master, structure of writing process
+
 P. Kuźma - koncepcje metodyki, programowanie, testy automatyczne aplikacji, technical leader
+
 Ł. Kracoń- programowanie, algorytmika, kontrola wersji, progaming leader
+
 Ł. Paczkowski - grafika, web master, dokumentacja projektu, presentation producer, testy aplikacji 
+
 H. Żarna - nieobecny na spotkaniu, brak możliwości sprawdzenia umiejętności
+
 6.	System pracy grupowej Asana
 
 7.	Prowadzenie strony - Piotr Marchlewicz

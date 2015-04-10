@@ -1,3 +1,5 @@
+Data spotkania: 29.03.2015r
+
 Plan spotkania:
 
 1.	Podział ról

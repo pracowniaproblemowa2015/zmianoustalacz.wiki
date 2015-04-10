@@ -44,9 +44,9 @@ Data spotkania: 29.03.2015r
 
 * H. Żarna - nieobecny na spotkaniu, brak możliwości sprawdzenia umiejętności
 
-6.	System pracy grupowej Asana
 
-7.	Prowadzenie strony - Piotr Marchlewicz
+System pracy grupowej Asana
+Prowadzenie strony - Piotr Marchlewicz
 
 Stworzenie raportu - Łukasz Paczkowski, Łukasz Kracoń
 Wstępny projekt plakatu - Łukasz Paczkowski

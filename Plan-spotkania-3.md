@@ -1,3 +1,4 @@
+Chairmanem - Piotr Marchlewicz
 1. Podsumowanie poprzedniego spotkania
 2. Wysłuchanie raportów nad tokiem prac kolejnych członków zespołu wraz z określeniem toku zawansowania i postępu prac
 3. Dyskusja nad pojawiającymi się problemami - jeśli ktoś je zgłosi

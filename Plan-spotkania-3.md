@@ -1,10 +1,11 @@
 Chairmanem - Piotr Marchlewicz
-1. Podsumowanie poprzedniego spotkania
-2. Wysłuchanie raportów nad tokiem prac kolejnych członków zespołu wraz z określeniem toku zawansowania i postępu prac
-3. Dyskusja nad pojawiającymi się problemami - jeśli ktoś je zgłosi
-4. Wyznaczenie kolejnych etapów prowadzenia prac, które należy zakończyć przed kolejnym spotkaniem
-5.Ustalenie następnego spotkania
-6. Wybór charimana oraz notariusza
+
+ 1. Podsumowanie poprzedniego spotkania
+ 2. Wysłuchanie raportów nad tokiem prac kolejnych członków zespołu wraz z określeniem toku zawansowania i postępu prac
+ 3. Dyskusja nad pojawiającymi się problemami - jeśli ktoś je zgłosi
+ 4. Wyznaczenie kolejnych etapów prowadzenia prac, które należy zakończyć przed kolejnym spotkaniem
+ 5.Ustalenie następnego spotkania
+ 6. Wybór charimana oraz notariusza
 
 Notatki:
 Zespół spotkał się w pełnym gronie

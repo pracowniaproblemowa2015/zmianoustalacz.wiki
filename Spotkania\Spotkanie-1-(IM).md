@@ -1,4 +1,5 @@
 Data spotkania: 29.03.2015r
+Chairmanem - Przemysław Michalik
 
 # Plan spotkania:
 

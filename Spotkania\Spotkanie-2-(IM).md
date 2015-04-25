@@ -1,7 +1,7 @@
 -Notatki spotkanie nr 2
 
 - Przewodniczący spotkania krótko w czterech zdaniach podsumował najważniejsze punkty ostatniego spotkania
-- Nieobecni członkowie zespołu wytłumaczyli swoją nieobecność
+- Nieobecni podczas poprzedniego spotkania członkowie zespołu wytłumaczyli swoją nieobecność
 - Członkowie zespołu odpowiedzialni za przygotowanie porównania technologii, które mogłyby zostać wykorzystane do przygotowania projektu przedstawili wszystkie propozycjie.
 - Temat technologii został poddany dyskusji na forum zespołu
 - Dyskusja, porównanie słabych oraz mocnych stron pozwoliły wykształtować wstępną strukturę na której oprze się projekt

@@ -16,5 +16,5 @@ Backend:
 
 - Zespół wytyczył cele, które należy zrealizować na najbliższe spotkanie, oraz ustalił konkretny harmonogram działań na najbliższe trzy tygodnie wraz z terminami zakończenia każdego zadania
 - Menager projektu podzielił zadania między członków zespołu
-- Ustalono termin kolejnego spotkania na 16.04.2015 godzina 20:00
+- Ustalono termin kolejnego spotkania na 20.04.2015 godzina 20:00
 - Chairmanem został wybrany - Piotr Marchlewicz, Notatki - Przemysław Michalik

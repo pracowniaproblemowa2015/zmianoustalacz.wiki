@@ -1,7 +1,7 @@
 This page contains instructions on how to setup development environment for working on scheduler.
 
 #Initial setup
-This steps are for linux users. I have no knowledge how to setup on windows. Maybe Przemek can help?
+This steps are for linux users. Maybe Przemek can help with windows?
 
 ##Requirements
 1. Java 7

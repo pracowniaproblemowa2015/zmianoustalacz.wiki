@@ -6,7 +6,7 @@ This steps are for linux users. Maybe Przemek can help with windows?
 ##Requirements
 1. Java 7
 2. Maven 3
-3. Mysql 5.2
+3. Mysql 5.1
 
 
 

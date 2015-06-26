@@ -13,13 +13,13 @@ Pomoc programistyczna, tester - Hubert Żarna
 
 
 
-1. Opis problemu.
+**1. Opis problemu.**
 
 Problem dotyczy optymalizacji pracy personelu medycznego w szpitalu. Należy zoptymalizować harmonogram pracy dla 13 pielęgniarek, zatrudnionych na różnych kontraktach godzinowych. Harmonogram ma być opracowany na 35 dni(5 tygodni) i ma zapewnić obsadę personelu na wszystkich zmianach zgodnie z wymaganiami.
 
 
 
-Ograniczenia obowiązkowe
+**Ograniczenia obowiązkowe**
 * Wszystkie zmiany muszą być pełne
 * Na każdy dzień pielęgniarka może zostać tylko na jednej zmianie
 * Każda z pielęgniarek może przekroczyć swój etat maksymalnie o 4 godziny na 5 tygodni.

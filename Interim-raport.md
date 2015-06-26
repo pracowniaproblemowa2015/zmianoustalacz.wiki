@@ -1,10 +1,15 @@
 PRACOWNIA PROBLEMOWA - POLITECHNIKA KRAKOWSKA - 2015
 
 Lider grupy - Przemysław Michalik
+
 Programista główny - Łukasz Kracoń
+
 UI Designer - Piotr Marchlewicz
+
 Grafik - Łukasz Paczkowski
+
 Tester, pomoc programistyczna - Hubert Żarna
+
 
 1. Opis problemu.
 

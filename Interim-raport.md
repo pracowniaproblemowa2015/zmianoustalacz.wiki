@@ -50,7 +50,7 @@ Wygenerowany plan powinien:
 * spełniać przynajmniej część ograniczeń dodatkowych
 * stanowić jedną całość z planem pozostałych pielęgniarek.
 
-** Wymagania dla administratora systemu:**
+**Wymagania dla administratora systemu:**
 * wyświetlanie całego planu
 * wyświetlenie planu poszczególych pielęgniarek
 * generowanie planu dla pielegniarek z uwzględnieniem wszystkich ograniczeń.

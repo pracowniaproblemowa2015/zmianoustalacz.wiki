@@ -4,11 +4,11 @@ Lider grupy - Przemysław Michalik
 
 Programista główny - Łukasz Kracoń
 
-UI Designer - Piotr Marchlewicz
+Strona internetowa, raportowanie - Piotr Marchlewicz
 
-Grafik - Łukasz Paczkowski
+Grafik, tester - Łukasz Paczkowski
 
-Tester, pomoc programistyczna - Hubert Żarna
+Pomoc programistyczna, tester - Hubert Żarna
 
 
 1. Opis problemu.

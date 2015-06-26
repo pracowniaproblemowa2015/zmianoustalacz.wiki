@@ -8,7 +8,7 @@ Strona internetowa, raportowanie - Piotr Marchlewicz
 
 Grafik, tester - Łukasz Paczkowski
 
-Pomoc programistyczna, tester - Hubert Żarna
+Pomoc programistyczna, tester - Hubert Żarna, Piotr Kuźma
 
 
 

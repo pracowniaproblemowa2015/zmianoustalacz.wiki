@@ -40,3 +40,20 @@ Problem dotyczy optymalizacji pracy personelu medycznego w szpitalu. Należy zop
 * Dla Pracowników dostępnych 0 - 30 godzin tygodniowo, ilość zmian w tygodniu to 2 - 3.
 * Dla Pracowników dostępnych 0 - 30 godzin tygodniowo, seria zmian w tygodniu to 2 - 3.
 * Nie powinno być nocnej (N) zmiany po porannej (E)
+
+
+
+**Ogólne wymagania:**
+
+Wygenerowany plan powinien:
+* spełniać wszystkich ograniczenia obowiązkowe
+* spełniać przynajmniej część ograniczeń dodatkowych
+* stanowić jedną całość z planem pozostałych pielęgniarek.
+
+** Wymagania dla administratora systemu:**
+* wyświetlanie całego planu
+* wyświetlenie planu poszczególych pielęgniarek
+* generowanie planu dla pielegniarek z uwzględnieniem wszystkich ograniczeń.
+
+
+

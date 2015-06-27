@@ -17,7 +17,7 @@ Obecność - wszyscy uczestnicy
 
 
 
-** Co zostało zrobione:**
+Co zostało zrobione:
 * Uruchomienie aplikacji, sprawdzenie funkcji logowania użytkowników
 * Przygotowanie opisu problemu do raportu
 * Przygotowanie opisu algorytmu do raportu

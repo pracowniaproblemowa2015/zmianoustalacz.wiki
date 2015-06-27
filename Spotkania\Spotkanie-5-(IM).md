@@ -1,8 +1,8 @@
 **Spotkanie NR 5**
-* Spotkanie 07.05.2015
-* Chariman Łukasz Paczkowski
-* Notariusz Łukasz Kracoń
-* Obecność - wszyscy uczestnicy
+Spotkanie 07.05.2015
+Chariman Łukasz Paczkowski
+Notariusz Łukasz Kracoń
+Obecność - wszyscy uczestnicy
 
 * Plan spotkania
 * 1. Podsumowanie poprzedniego spotkania

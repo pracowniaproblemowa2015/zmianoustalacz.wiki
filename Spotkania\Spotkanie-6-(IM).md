@@ -16,8 +16,9 @@ Obecność - wszyscy uczestnicy
 * Praca nad raportem końcowym
 
 
-* Co zostało zrobione:
-* * Uruchomienie aplikacji, sprawdzenie funkcji logowania użytkowników
-* * Przygotowanie opisu problemu do raportu
-* * Przygotowanie opisu algorytmu do raportu
-* * Sprawdzenie poprawności działania algorytmu pod względem spełniania wszystkich HARD CONSTRAIN
+
+** Co zostało zrobione:**
+* Uruchomienie aplikacji, sprawdzenie funkcji logowania użytkowników
+* Przygotowanie opisu problemu do raportu
+* Przygotowanie opisu algorytmu do raportu
+* Sprawdzenie poprawności działania algorytmu pod względem spełniania wszystkich HARD CONSTRAIN

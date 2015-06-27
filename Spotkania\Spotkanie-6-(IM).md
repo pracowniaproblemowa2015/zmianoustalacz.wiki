@@ -10,10 +10,10 @@ Obecność - wszyscy uczestnicy
 
 
 * Plan spotkania
-* 1. Podsumowanie poprzedniego spotkania
-* 2. Sprawdzenie, czy pracę idą zgodnie z planem
-* 3. Testowanie aplikacji
-* 4. Praca nad raportem końcowym
+* Podsumowanie poprzedniego spotkania
+* Sprawdzenie, czy pracę idą zgodnie z planem
+* Testowanie aplikacji
+* Praca nad raportem końcowym
 
 
 * Co zostało zrobione:

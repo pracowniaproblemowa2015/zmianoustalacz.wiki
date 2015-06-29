@@ -1,0 +1,3 @@
+Final report dostępny jest pod adresem:
+
+https://www.icloud.com/pages/AwBWCAESEIsw_iNbJXiDcx-OVxrmh6oaKsNTvCOVdvUEKznYnWbnxDQ3rNjaayY-iPURAS_3zJ29X61XG21BXwlmzAMCUCAQEEIEbjGq9ijdQfX3yN-T-50_63tZUo9dEP1X5PDkL2mMwJ#intermreport_2
